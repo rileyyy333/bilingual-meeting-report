@@ -1,33 +1,48 @@
-# 月会双语报告 | Báo cáo Họp Tháng
+# 月会双语文档 | Tài liệu Họp Tháng Song Ngữ (TikTok 团播)
+
+---
+
+# 第一部分：会议原文实录 | Phần 1: Bản ghi nguyên văn (Nguyên bản ghi âm)
+
+> **说明 / Ghi chú**：本部分完整保留会议录音中的原话与语境（中文保留中文、越南语保留越南语），不做专业化改写，便于核对原始表述。
+
+- **[00:00] 发言人 / Người nói 1**：（原话记录 / Ghi nguyên văn）
+- **[05:30] 发言人 / Người nói 2**：（原话记录 / Ghi nguyên văn）
+
+---
+
+# 第二部分：TikTok 团播专业双语月会报告 | Phần 2: Báo cáo chuyên môn Họp Tháng (Livestream nhóm TikTok)
 
 ## 1. 会议基本信息 | Thông tin cuộc họp
 
 | 项目 / Hạng mục | 内容 / Nội dung |
 | :--- | :--- |
-| **会议主题 / Chủ đề** | YYYY年MM月月度总结与规划会议 / Họp tổng kết & kế hoạch tháng MM/YYYY |
+| **会议主题 / Chủ đề** | YYYY年MM月 TikTok 团播月度总结与规划会议 / Họp tổng kết & kế hoạch tháng MM/YYYY - Livestream nhóm TikTok |
 | **日期时间 / Ngày giờ** | YYYY-MM-DD HH:MM |
-| **参会人员 / Thành phần tham dự** | （根据录音填写 / Ghi theo ghi âm） |
+| **参会人员 / Thành phần tham dự** | （如：公会管理层、运营、中控、主持、主播团队 / Quản lý MCN, Vận hành, Điều phối, MC, Team Idol） |
 | **翻译及纪要 / Phiên dịch & Thư ký** | （默认填写用户或留空 / Mặc định hoặc để trống） |
 
 ---
 
-## 2. 月度核心成果与数据回顾 | Tổng kết thành tựu & số liệu tháng
+## 2. 月度核心业绩与 KPI 回顾 | Tổng kết doanh số & KPI tháng
 
 ### 中文摘要
-- **核心指标 / KPI 完成情况**：……
-- **本月重点突破**：……
+- **月度总流水 / 音浪（钻石）**：目标达成率、环比/同比变化。
+- **核心流量与转化数据**：月均场观、峰值在线（CCU）、留存率、付费转化率、UV 价值。
+- **大户与粉丝团维护**：高净值玩家（榜一大哥）留存与私域维护情况。
 
 ### Tóm tắt tiếng Việt
-- **Tình hình hoàn thành chỉ số cốt lõi / KPI**: ...
-- **Điểm nhấn / Đột phá trong tháng**: ...
+- **Tổng doanh thu quà tặng / Kim cương tháng**: Tỷ lệ hoàn thành mục tiêu, biến động so với tháng trước.
+- **Chỉ số lưu lượng & Chuyển đổi cốt lõi**: Lượt xem trung bình, đỉnh CCU, tỷ lệ giữ chân (Retention), tỷ lệ chuyển đổi nạp quà, giá trị UV.
+- **Chăm sóc Mạnh thường quân & Hội fan**: Tình hình giữ chân Top donate và chăm sóc khách hàng VIP.
 
 ---
 
-## 3. 各部门 / 模块进展汇报 | Báo cáo tiến độ các bộ phận / hạng mục
+## 3. 各组 / 各岗位进展汇报 | Báo cáo tiến độ các nhóm / Bộ phận
 
-### [部门/模块名称] | [Tên bộ phận / hạng mục]
-- **中文**：本月完成情况、亮点与未达标项说明。
-- **Tiếng Việt**: Tình hình hoàn thành trong tháng, điểm sáng và các hạng mục chưa đạt.
+### [如：直播间 A 组 / 运营组 / 妆造与内容组] | [VD: Nhóm Live A / Bộ phận Vận hành / Bộ phận Tạo hình & Nội dung]
+- **中文**：本月核心成果、达标与未达标项说明。
+- **Tiếng Việt**: Thành tựu nổi bật trong tháng, các hạng mục đạt và chưa đạt chỉ tiêu.
 
 ---
 
@@ -41,7 +56,7 @@
 
 ## 5. 下月目标与重点规划 | Mục tiêu & Kế hoạch trọng tâm tháng tới (Action Items)
 
-| 序号 / STT | 重点任务 (中文) | Nhiệm vụ trọng tâm (Tiếng Việt) | 目标/交付标准 (中文 / Tiếng Việt) | 负责人 / Phụ trách | 截止日期 / Hạn chót |
+| 序号 / STT | 重点规划 (中文) | Kế hoạch trọng tâm (Tiếng Việt) | 目标/交付标准 (中文 / Tiếng Việt) | 负责人 / Phụ trách | 截止日期 / Hạn chót |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | | | | | YYYY-MM-DD |
 
