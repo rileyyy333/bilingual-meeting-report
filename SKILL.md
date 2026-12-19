@@ -39,8 +39,8 @@ Determine from the user's message, filename, or audio content:
 Write the complete two-part Markdown file to the scratch directory first (e.g., `report-YYYY-MM-DD.md`), following [weekly-template.md](./references/weekly-template.md) or [monthly-template.md](./references/monthly-template.md):
 
 1. **Part 1 — 保留原文 (Verbatim Original Transcript)**:
-   - Transcribe the spoken content faithfully in its **original language(s)** (Chinese stays Chinese, Vietnamese stays Vietnamese; include speaker labels/timestamps when discernible).
-   - Do **not** over-edit, summarize away, or alter the speaker's original phrasing—this serves as the auditable source record.
+   - Record the spoken content faithfully **with Chinese as the primary language (以中文语言为主)**, since Vietnamese in the meeting is primarily used for live translation of the Chinese speech (if a Vietnamese participant raises independent points not stated in Chinese, record those faithfully as well).
+   - Do **not** over-edit, summarize away, or rewrite into professional jargon—preserve the original spoken phrasing as an auditable source record.
 2. **Part 2 — 报告词语润色 & 正式双语报告 (Professional TikTok 团播 Bilingual Report)**:
    - Transform colloquial/spoken phrases from the recording into **professional, concise TikTok 团播 business wording** in both Chinese and Vietnamese.
    - Reference [tiktok-glossary.md](./references/tiktok-glossary.md) so domain terms (e.g., 团播、音浪/钻石、PK、中控/运营、留存率、黄金档、妆造、话术、限流/违规) are translated accurately and consistently across both languages.
