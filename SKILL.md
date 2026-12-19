@@ -14,6 +14,23 @@ Convert mixed Chinese-Vietnamese meeting recordings for **TikTok 团播 (TikTok 
 1. **第一部分：会议原文实录 | Phần 1: Bản ghi nguyên văn (Original Transcript)** — preserves what was actually spoken in the recording.
 2. **第二部分：TikTok 团播专业双语报告 | Phần 2: Báo cáo chuyên môn Livestream nhóm TikTok** — refines spoken/colloquial wording into professional TikTok 团播 industry terminology in both Chinese and Vietnamese.
 
+## Phone → Computer Inbox Mode (手机上传 → 自动处理)
+
+The user records on their phone and uploads to a Google Drive folder named **`会议录音收件箱 Hộp thư ghi âm họp`** (Drive app → Upload, or share the recording to Drive from the phone's voice recorder). The agent then picks up new recordings and runs the full workflow automatically.
+
+Trigger phrases: "处理收件箱", "检查新录音", "run inbox", or an automation prompt.
+
+1. Find the inbox folder:
+   ```powershell
+   gdrive readonly search --name-contains "会议录音收件箱"
+   ```
+   Inside it, a subfolder **`已处理 Đã xử lý`** holds finished recordings (create it with `gdrive mutate mkdir` if missing).
+2. List audio/video files directly in the inbox (not in `已处理`): `gdrive readonly ls <INBOX_ID>`. Accept `.m4a .mp3 .wav .aac .ogg .flac .amr .mp4`. If none, reply "没有新录音 / Không có ghi âm mới" and stop.
+3. For each file: download to scratch (`gdrive readonly download <FILE_ID> --out <scratch>\<name>`), guess meeting type from the filename (含 "周/周会/tuần/weekly" → 周会; "月/月会/tháng/monthly" → 月会). If it cannot be determined, infer from content (monthly if it reviews the whole month/KPIs) and state the assumption in the reply.
+4. Run Workflow steps 2–4 above (two-part report → Google Doc).
+5. Only after the Doc is created successfully, move the audio to `已处理`: `gdrive mutate mv <FILE_ID> <PROCESSED_ID>`. On failure, leave the file in the inbox so it is retried; never delete recordings.
+6. Reply with a list: recording name → Google Doc link.
+
 ## Workflow
 
 ### 1. Identify Meeting Type & Context
